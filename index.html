@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Mazi Kazemi — Arizona State University</title>
-    <meta name="description" content="Maziar Kazemi, Assistant Professor of Finance at W.P. Carey School of Business, Arizona State University. Research in asset pricing, innovation, intangibles, and labor.">
+    <meta name="description" content="Maziar Kazemi, Assistant Professor of Finance at W.P. Carey School of Business, Arizona State University. Research in asset pricing, innovation and intangible capital, and investment management.">
     <meta name="google-site-verification" content="6YvlPbnt2DJMVzb3qzMg_ZmNvSaXvNlXcvvAoZFIjJQ" />
 
     <!-- FONTS: Using Libre Baskerville (serif) + Source Sans 3 (sans) -->
@@ -121,7 +121,6 @@
             border-radius: 4px;
             object-fit: cover;
             flex-shrink: 0;
-            /* PLACEHOLDER: Replace src with your actual photo */
             background: var(--color-border);
         }
         .hero-text { flex: 1; }
@@ -161,6 +160,7 @@
             border-bottom: 1px solid var(--color-border);
         }
         section:last-of-type { border-bottom: none; }
+        .section-title-next { margin-top: var(--section-gap); }
 
         .section-title {
             font-family: var(--font-display);
@@ -290,7 +290,6 @@
         </button>
         <div class="nav-links">
             <a href="#research">Research</a>
-            <!-- UPDATE: Link to your CV PDF -->
             <a href="kazemi_cv.pdf">CV</a>
         </div>
     </div>
@@ -302,10 +301,6 @@
 <header class="hero">
     <div class="container">
         <div class="hero-inner">
-            <!--
-                UPDATE: Replace the placeholder below with your photo.
-                Example: <img class="hero-photo" src="photo.jpg" alt="Mazi Kazemi">
-            -->
             <img class="hero-photo" src="mmkazemi.png" alt="Mazi Kazemi">
 
             <div class="hero-text">
@@ -313,7 +308,7 @@
                 <div class="subtitle">Assistant Professor of Finance · W.P. Carey School of Business · Arizona State University</div>
 
                 <p class="bio">
-                    I am an assistant professor of finance at Arizona State University within the W.P. Carey School of Business. I joined ASU after completing my PhD in Financial Economics at MIT Sloan. My research focuses on the interaction of financial markets, labor markets, and innovation. Outside of academia, I am an avid reader and writer of poetry and literary fiction.
+                    I am an assistant professor of finance at Arizona State University within the W.P. Carey School of Business. I joined ASU after completing my PhD in Financial Economics at MIT Sloan. My research is in asset pricing, with a focus on innovation and intangible capital, factor risk premia, and the performance of active funds. Outside of academia, I am an avid reader and writer of poetry and literary fiction.
                 </p>
 
                 <div class="links">
@@ -328,13 +323,29 @@
 </header>
 
 <!-- ==========================================
-     RESEARCH — WORKING PAPERS
+     RESEARCH
      ========================================== -->
 <section id="research">
     <div class="container">
-        <h2 class="section-title">Working Papers</h2>
+        <h2 class="section-title">Publications</h2>
 
-        <!-- PAPER 1 -->
+        <div class="paper">
+            <div class="paper-title">
+                <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4351116">Process Intangibles and Agency Conflicts</a>
+            </div>
+            <div class="paper-meta">
+                with Hui Chen, Ali Kakhbod, Hao Xing · <em>Journal of Finance</em>, forthcoming
+            </div>
+            <p class="paper-abstract">
+                We examine the role of process innovation in shaping firm investment and compensation. Empirically, investment, executive pay, and firm valuation all rise with process intensity—the share of innovation that is process-focused. To account for these patterns, we develop a dynamic agency model in which process innovation enhances intangible capital efficiency and improves firm-specific capital productivity, but exacerbates the hold-up problem for managers and skilled labor. The model not only explains the observed links between process intensity, investment, and compensation, but also predicts a convex relationship between compensation and process intensity. These predictions are supported by the data.
+            </p>
+            <div class="paper-links">
+                <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4351116">SSRN</a>
+            </div>
+        </div>
+
+        <h2 class="section-title section-title-next">Working Papers</h2>
+
         <div class="paper">
             <div class="paper-title">
                 <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3988890">Intangible Investment, Displacement Risk, and the Value Discount</a>
@@ -343,32 +354,13 @@
                 Solo-authored · Last updated 2026
             </div>
             <p class="paper-abstract">
-                Investment composition matters for asset pricing. I develop a production-based model where firms invest in both tangible and intangible capital. The model predicts that, conditional on intangible-adjusted book-to-market, expected returns increase in investment composition---the difference between intangible and tangible investment rates---through differential exposure to displacement risk. Empirically, portfolios sorted on investment composition generate significant alphas, with annual premia of 4--5\% unconditionally and 9--10\% when conditioned on valuation. I validate the mechanism and apply the framework to explain the decline of the value premium as a compositional shift in investment.
+                Investment composition matters for asset pricing. I develop a production-based model where firms invest in both tangible and intangible capital. The model predicts that, conditional on intangible-adjusted book-to-market, expected returns increase in investment composition—the difference between intangible and tangible investment rates—through differential exposure to displacement risk. Empirically, portfolios sorted on investment composition generate significant alphas, with annual premia of 4–5% unconditionally and 9–10% when conditioned on valuation. I validate the mechanism and apply the framework to explain the decline of the value premium as a compositional shift in investment.
             </p>
             <div class="paper-links">
                 <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3988890">SSRN</a>
             </div>
         </div>
 
-        <!-- PAPER 2 -->
-        <div class="paper">
-            <div class="paper-title">
-                <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4351116">Process Intangibles and Agency Conflicts</a>
-                <span class="paper-status rr">Forthcoming Journal of Finance</span>
-            </div>
-            <div class="paper-meta">
-                with Hui Chen, Ali Kakhbod, Hao Xing · Last updated 2026
-            </div>
-            <p class="paper-abstract">
-                <!-- UPDATE: Add full abstract here -->
-                We examine the role of process innovation in shaping firm investment and compensation. Empirically, investment, executive pay, and firm valuation all rise with process intensity---the share of innovation that is process-focused. To account for these patterns, we develop a dynamic agency model in which process innovation enhances intangible capital efficiency and improves firm-specific capital productivity,  but exacerbates the hold-up problem for managers and skilled labor. The model not only explains the observed links between process intensity, investment, and compensation, but also predicts a convex relationship between compensation and process intensity. These predictions are supported by the data.
-            </p>
-            <div class="paper-links">
-                <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4351116">SSRN</a>
-            </div>
-        </div>
-
-        <!-- PAPER 3 -->
         <div class="paper">
             <div class="paper-title">
                 <a href="https://papers.ssrn.com/abstract=3934624">Individual Factor Risk Premia Can Be Identified When the Vector Cannot</a>
@@ -377,8 +369,7 @@
                 with Peter G. Hansen · Last updated 2025
             </div>
             <p class="paper-abstract">
-                <!-- UPDATE: Add full abstract here -->
-                A factor's risk premium can be point-identified even when the vector of risk premia is not. We derive the necessary and sufficient condition---the kernel-orthogonality (KO) condition---and show it is equivalent to the existence of a population mimicking portfolio. When KO fails, standard estimators converge to a random variable rather than a constant, and $t$-tests spuriously reject zero risk premia. We develop a test to determine \emph{which} individual factor risk premia are identified, not just whether the entire model is identified. Applying our methodology to well-known models, we find that certain factors (e.g., consumption growth, intermediary leverage) fail KO while others (e.g., the market) pass. 
+                A factor's risk premium can be point-identified even when the vector of risk premia is not. We derive the necessary and sufficient condition—the kernel-orthogonality (KO) condition—and show it is equivalent to the existence of a population mimicking portfolio. When KO fails, standard estimators converge to a random variable rather than a constant, and <em>t</em>-tests spuriously reject zero risk premia. We develop a test to determine <em>which</em> individual factor risk premia are identified, not just whether the entire model is identified. Applying our methodology to well-known models, we find that certain factors (e.g., consumption growth, intermediary leverage) fail KO while others (e.g., the market) pass. 
             </p>
             <div class="paper-links">
                 <a href="https://papers.ssrn.com/abstract=3934624">SSRN</a>
@@ -386,74 +377,50 @@
             </div>
         </div>
 
-        <!-- PAPER 4 -->
         <div class="paper">
             <div class="paper-title">
                 <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5686704">Estimating and Decomposing Factor Risk Premia Without a Factor Model</a>
             </div>
             <div class="paper-meta">
-                Solo-authored · Last updated 2025
+                Solo-authored · Last updated 2026
             </div>
             <p class="paper-abstract">
-                <!-- UPDATE: Add full abstract here -->
-                I recover a strictly positive, semi-parametric stochastic discount factor from test asset returns and use it to estimate and decompose factor risk premia. The SDF is the closest positive probability measure to the empirical distribution such that no-arbitrage holds. Each factor is priced individually against this SDF; the estimate does not depend on which other factors the researcher specifies. Sorting states by marginal utility and cumulating each factor's per-state contribution reveals where the premium originates. Factors differ sharply: SMB earns 91\% of its premium in the worst 5\% of states; HML and RMW reach only 52--65\% by the same point; momentum accumulates almost entirely outside the left tail.
+                I recover a strictly positive, semi-parametric stochastic discount factor from test asset returns and use it to estimate and decompose factor risk premia. The SDF is the closest positive probability measure to the empirical distribution such that no-arbitrage holds. Each factor is priced individually against this SDF; the estimate does not depend on which other factors the researcher specifies.
             </p>
             <div class="paper-links">
                 <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5686704">SSRN</a>
             </div>
         </div>
 
-        <!-- PAPER 5 -->
         <div class="paper">
             <div class="paper-title">When Does Active Trading Pay?</div>
-            <div class="paper-meta">with George Aragon, Xiaohui Yang · AFA 2027</div>
+            <div class="paper-meta">with George Aragon, Xiaohui Yang · AFA 2027, Hedge Fund Research Conference 2027, MFA 2027</div>
+        </div>
+
+        <h2 class="section-title section-title-next">Works in Progress</h2>
+
+        <div class="paper">
+            <div class="paper-title">Marginal Utility from the Cross-Section: Minimum-Divergence Discount Factors and the Transitory Component of Risk Premia</div>
+            <div class="paper-meta">with Fotis Grigoris, Petra Sinagl</div>
+        </div>
+
+        <div class="paper">
+            <div class="paper-title">The Shape of Risk</div>
+            <div class="paper-meta">with Valeria Fedyk, Kevin Schneider</div>
+        </div>
+
+        <div class="paper">
+            <div class="paper-title">Better to Be Lucky Than Good</div>
+            <div class="paper-meta">with Yuchen Chen</div>
+        </div>
+
+        <div class="paper">
+            <div class="paper-title">Technical Analysis and Option-Implied Moments</div>
+            <div class="paper-meta">with Fousseni Chabi-Yo, Yueliang Lu, Guofu Zhou</div>
         </div>
     </div>
 </section>
 
-
-<!-- ==========================================
-     PRESENTATIONS
-     ========================================== 
-<section id="presentations">
-    <div class="container">
-        <h2 class="section-title">Invited Presentations</h2>
-
-        <div class="pres-year">
-            <div class="year-label">2026</div>
-            <div class="venues">Eastern Finance; Frontiers of Factor Investing</div>
-        </div>
-
-        <div class="pres-year">
-            <div class="year-label">2025</div>
-            <div class="venues">ITAM Finance; Eastern Finance; Frontier Topics in Macro-Finance*</div>
-        </div>
-
-        <div class="pres-year">
-            <div class="year-label">2024</div>
-            <div class="venues">AFA; WFA; ASU–UoA Junior Conference</div>
-        </div>
-
-        <div class="pres-year">
-            <div class="year-label">2023</div>
-            <div class="venues">SGF; Tepper–LAEF Advances in Macro-Finance; SDU Conference; SIF*; NBER SI (Capital Markets and the Economy)</div>
-        </div>
-
-        <div class="pres-year">
-            <div class="year-label">2022</div>
-            <div class="venues">ASU–UA Junior Conference</div>
-        </div>
-
-        <div class="pres-year">
-            <div class="year-label">2021</div>
-            <div class="venues">SoFie Annual Conference*</div>
-        </div>
-
-        <p style="font-size: 0.82rem; color: var(--color-text-secondary); margin-top: 0.75rem;">
-            * Presentation by co-author
-        </p>
-    </div>
-</section>-->
 
 <!-- ==========================================
      EDUCATION & BACKGROUND
@@ -468,7 +435,7 @@
         </div>
         <div class="timeline-item">
             <div class="year">2018</div>
-            <div class="detail"><strong>Masters of Finance</strong> · MIT Sloan School of Management</div>
+            <div class="detail"><strong>Master of Finance</strong> · MIT Sloan School of Management</div>
         </div>
         <div class="timeline-item">
             <div class="year">2009–2013</div>

@@ -1,9 +1,9 @@
-\documentclass[11pt]{article}
+\documentclass[10pt]{article}
 
 
 % ====== Drop-in CV helpers (paste after \documentclass) =====================
 % Packages (safe to include in most classes)
-\usepackage[margin=1in]{geometry}
+\usepackage[margin=0.9in]{geometry}
 \usepackage[T1]{fontenc}
 \usepackage[utf8]{inputenc}
 \usepackage{lmodern}
@@ -12,7 +12,7 @@
 \usepackage{enumitem}
 \usepackage{tabularx}
 \usepackage{ragged2e}
-\usepackage{tabularx}
+\usepackage{needspace}
 
 
 \usepackage{array}
@@ -27,12 +27,12 @@
 
 % --- Section styling ---
 \newcommand{\sectionline}{\vspace{-7pt}\noindent\rule{\textwidth}{0.4pt}\vspace{6pt}}
-\newcommand{\cvsection}[1]{\vspace{10pt}\textbf{\large #1}\par\sectionline}
+\newcommand{\cvsection}[1]{\needspace{5\baselineskip}\vspace{6pt}\textbf{\large #1}\par\sectionline}
 
 
 % --- Tabular tuning for perfect alignment ---
 \setlength{\tabcolsep}{0pt}     % no extra horizontal padding inside tables
-\renewcommand{\arraystretch}{1.15}
+\renewcommand{\arraystretch}{1.05}
 
 
 % Column types: fixed-width left column for dates; flexible right column
@@ -93,12 +93,12 @@
 
 \cvsection{Education}
 \cvitem{2015–2022}{Ph.D., Financial Economics}{MIT Sloan School of Management}{}
-\cvitem{2018}{Masters of Finance}{MIT Sloan School of Management}{}
+\cvitem{2018}{Master of Finance}{MIT Sloan School of Management}{}
 \cvitem{2009–2013}{B.A., Economics and Mathematics}{Vassar College}{}
 
 
 \cvsection{Research Interests}
-Asset Pricing; Innovation and Intangibles; Labor and Finance; Investment Management
+Asset Pricing; Innovation and Intangible Capital; Investment Management; Labor and Finance
 
 
 \cvsection{Publications}
@@ -108,7 +108,7 @@ Asset Pricing; Innovation and Intangibles; Labor and Finance; Investment Managem
 
 
 \cvsection{Working Papers}
-\footnotesize{\textit{Dates indicate last public update of drafts}}
+{\footnotesize\textit{Dates indicate last public update of drafts}}
 \begin{tightlist}
   \item \textbf{\href{https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3988890}{Intangible Investment, Displacement Risk, and the Value Discount}}, 2026.
   \item \textbf{\href{https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3934624}{Individual Factor Risk Premia Can Be Identified When the Vector Cannot}} (with Peter G. Hansen), 2025.
@@ -117,13 +117,21 @@ Asset Pricing; Innovation and Intangibles; Labor and Finance; Investment Managem
 \end{tightlist}
 
 
+\cvsection{Works in Progress}
+\begin{tightlist}
+  \item \textbf{Marginal Utility from the Cross-Section: Minimum-Divergence Discount Factors and the Transitory Component of Risk Premia} (with Fotis Grigoris, Petra Sinagl).
+  \item \textbf{The Shape of Risk} (with Valeria Fedyk, Kevin Schneider).
+  \item \textbf{Better to Be Lucky Than Good} (with Yuchen Chen).
+  \item \textbf{Technical Analysis and Option-Implied Moments} (with Fousseni Chabi-Yo, Yueliang Lu, Guofu Zhou).
+\end{tightlist}
+
+
 \cvsection{Awards \& Grants}
 \textbf{2026:} FMA Annual Meeting Best Paper Award, Semifinalist; W.\,P. Carey AI Catalyst Grant, ``Measuring Firm-Level Intangible Capital at Scale: An LLM-Based Approach to 10-K Analysis.''
 
 
-\vspace{2cm}
 \cvsection{Seminars \& Brownbags}
-\footnotesize{$^\dagger$\textit{Indicates scheduled}. *Indicates brown bag}\\
+{\footnotesize $^\dagger$\textit{Scheduled}. *\textit{Brown bag}.}\\
 \textbf{2026:} University of Arizona*; University of Rochester*. \\
 \textbf{2023:} UC Irvine*; University of Arizona. \\
 \textbf{2022:} Arizona State University; Temple University; The Ohio State University; University of Maryland; UT Dallas; McGill University; UMass Amherst. \\
@@ -131,22 +139,22 @@ Asset Pricing; Innovation and Intangibles; Labor and Finance; Investment Managem
 
 
 \cvsection{Invited Conference Presentations}
-\footnotesize{$^\dagger$\textit{Indicates scheduled}. *Indicates presentation by co-author}\\
+{\footnotesize $^\dagger$\textit{Scheduled}. *\textit{Presented by coauthor}.}\\
 \textbf{2027:} AFA$^\dagger$; Hedge Fund Research Conference$^\dagger$; MFA$^\dagger$.\\
-\textbf{2026:} Eastern Finance; Frontiers of Factor Investing; AIM Investment Conference; FMA (2x); ASU–UoA Junior Conference.\\
+\textbf{2026:} Eastern Finance; Frontiers of Factor Investing; AIM Investment Conference; FMA (2x); ASU–UoA Junior Conference*.\\
 \textbf{2025:} ITAM Finance; Eastern Finance; Frontier Topics in Macro-Finance*. \\
 \textbf{2024:} AFA; WFA; ASU–UoA Junior Conference. \\
 \textbf{2023:} SGF; Tepper–LAEF Advances in Macro-Finance; SDU Conference; SIF*; NBER SI (Capital Markets and the Economy). \\
-\textbf{2022:} ASU–UA Junior Conference. \\
-\textbf{2021:} SoFie Annual Conference*. \\
-\textbf{2018:} SoFie Summer School; Yale SOM Doctoral Finance Conference. \\
+\textbf{2022:} ASU–UoA Junior Conference. \\
+\textbf{2021:} SoFiE Annual Conference*. \\
+\textbf{2018:} SoFiE Summer School; Yale SOM Doctoral Finance Conference. \\
 \textbf{2015:} Georgetown CER Biennial Conference*.
 
 
 \cvsection{Conference Discussions}
 \textbf{2026:} Eastern Finance; ``Testing Model-Based Contributions in Misspecified Asset Pricing Models'' (Sarisoy)\\
 \textbf{2025:} NFA; “Data, Markups, and Asset Prices” (Corhay et al.); Eastern Finance; “Start-Up Financing, Entry and Innovation” (Parry) \\
-\textbf{2023:} SGF; “Non-Standard Errors” (Menkveld et al.); ASU–UA Junior; “Do Personal Taxes Drive Unrelated M\&A?” (Coles et al.); USC Macro-Finance; “Appropriated Growth” (Chen et al.).
+\textbf{2023:} SGF; “Non-Standard Errors” (Menkveld et al.); ASU–UoA Junior; “Do Personal Taxes Drive Unrelated M\&A?” (Coles et al.); USC Macro-Finance; “Appropriated Growth” (Chen et al.).
 
 
 
@@ -160,7 +168,7 @@ Asset Pricing; Innovation and Intangibles; Labor and Finance; Investment Managem
 
 
 \cvsection{Advising}
-Rasoul Foroughfard (2025-)\\
+\textbf{Doctoral:} Rasoul Foroughfard (2025–)
 
 
 
